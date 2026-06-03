@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-oxo-900: #0f172a;
+  --color-oxo-800: #1e293b;
+  --color-oxo-700: #334155;
+  --color-oxo-600: #475569;
+  --color-oxo-500: #64748b;
+  --color-oxo-400: #94a3b8;
+  --color-oxo-300: #cbd5e1;
+  --color-oxo-200: #e2e8f0;
+  --color-oxo-100: #f1f5f9;
+  --color-oxo-50: #f8fafc;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.animate-pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
